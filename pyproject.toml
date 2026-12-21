@@ -3,9 +3,7 @@ name = "factory-pulse"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-authors = [
-    { name = "raadon96", email = "adnen.boumessouer@gmail.com" }
-]
+authors = [{ name = "raadon96", email = "adnen.boumessouer@gmail.com" }]
 requires-python = ">=3.14"
 dependencies = []
 
@@ -15,3 +13,25 @@ factory-pulse = "factory_pulse:main"
 [build-system]
 requires = ["uv_build>=0.13.7,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "ty>=1.5.0",
+    "ruff>=0.17.8",
+    "pytest>=9.2.0",
+    "import-linter>=2.18",
+    "pre-commit>=4.7.0",
+    "pre-commit-hooks>=6.0.0",
+]
+
+[tool.ruff]
+line-length = 88
+extend-exclude = ["*.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+unfixable = ["F401"]
+
+[tool.ty.environment]
+python = ".venv"
