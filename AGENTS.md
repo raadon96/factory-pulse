@@ -47,6 +47,3 @@ Rules:
 - Always include the GitHub issue number. If there is no issue, ask before creating the branch; once approved, name it `<type>/<short-slug>`.
 - If a change spans several types, pick the main one.
 
-### Attribution
-
-- Never credit Claude or Claude Code as a contributor: no `Co-Authored-By` trailer in commits, no "Generated with Claude Code" line in PR bodies, issues or comments.
