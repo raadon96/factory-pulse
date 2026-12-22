@@ -47,3 +47,7 @@ Rules:
 - Always include the GitHub issue number. If there is no issue, ask before creating the branch; once approved, name it `<type>/<short-slug>`.
 - If a change spans several types, pick the main one.
 
+## Preferences
+
+- When reporting information to me, be extremely concise and sacrificce grammar for the sake of consision.
+
