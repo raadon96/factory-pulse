@@ -43,3 +43,7 @@ unfixable = ["F401"]
 
 [tool.ty.environment]
 python = ".venv"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: slow tests, skipped in pre-commit"]
