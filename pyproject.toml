@@ -5,7 +5,13 @@ description = "Add your description here"
 readme = "README.md"
 authors = [{ name = "raadon96", email = "adnen.boumessouer@gmail.com" }]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "polars>=2.2.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+]
 
 [project.scripts]
 factory-pulse = "factory_pulse:main"
@@ -23,6 +29,8 @@ dev = [
     "import-linter>=2.18",
     "pre-commit>=4.7.0",
     "pre-commit-hooks>=6.0.0",
+    "plotly>=7.2.0",
+    "nbformat>=5.11.1",
 ]
 
 [tool.ruff]
